@@ -1,0 +1,38 @@
+*{
+    margin : 0;
+    padding : 0;
+    box-sizing: border-box;
+}
+
+.accoheading{
+    background-color: tomato;
+    color:white;
+    padding: 10px;
+    margin : 0;
+}
+
+.accocontent{
+    border:1px solid grey;
+    padding : 10px;
+    margin: 0;
+    display: none;
+    position: relative;
+}
+
+.accoheading.active{
+    background-color: gold;
+}
+
+.accoheading.active + .accocontent{
+    display: block;
+}
+
+.accoheading::after{
+    content : '+';
+    right : 20px;
+    position  : absolute;
+}
+
+.accoheading.active::after{
+    content: '-';
+}
